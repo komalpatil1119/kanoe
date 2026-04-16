@@ -132,7 +132,7 @@ h2 {
 }
 @media only screen and (max-width: 767px) {
   h2 {
-    font-size: 30px;
+    font-size: 25px;
   }
 }
 
@@ -11879,9 +11879,16 @@ blockquote {
     font-size: 28px;
     font-weight: 700;
     color: #222;
-    margin-bottom: 20px;
+    margin-bottom: 10px;
     text-align: center;
     line-height: 1.6;
+  }
+  .membership-content p {
+    text-align: justify;
+    font-size: 15px;
+  }
+  .feature-box h5 {
+    font-size: 14px;
   }
 }
 
@@ -14855,5 +14862,17 @@ body.header-sticky-active {
 @media only screen and (max-width: 767px) {
   .conact-info-wrap {
     height: auto;
+  }
+  .about-section img {
+    border-radius: 20px;
+    margin-bottom: 20px;
+  }
+  .breadcrumb_box h1 {
+    color: #fff;
+    font-size: 30px;
+  }
+  .messonry-button button span.filter-text {
+    font-size: 16px;
+    font-weight: 500;
   }
 }
